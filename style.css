@@ -1,0 +1,54 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page */
+body {
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    background-color: royalblue;
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Main Content */
+main {
+    padding: 30px;
+}
+
+main p {
+    margin-bottom: 20px;
+}
+
+/* Contact Button */
+.contact-btn {
+    position: fixed;
+
+    bottom: 20px;
+    right: 20px;
+
+    background-color: crimson;
+    color: white;
+
+    text-decoration: none;
+
+    padding: 15px 25px;
+
+    border-radius: 30px;
+
+    font-weight: bold;
+
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Hover */
+.contact-btn:hover {
+    background-color: darkred;
+}
